@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muhammad Saqib - Result + Assistant</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="top"><h2>Welcome, Muhammad Saqib</h2><p>Result Card + Saqib Assistant</p></div>
+
+<div class="box">
+<h3 style="color:#ea580c">My Result Card - 600 Marks</h3>
+<label>English</label><input type="number" id="s1" placeholder="0-100">
+<label>Urdu</label><input type="number" id="s2" placeholder="0-100">
+<label>Math</label><input type="number" id="s3" placeholder="0-100">
+<label>Science</label><input type="number" id="s4" placeholder="0-100">
+<label>Computer</label><input type="number" id="s5" placeholder="0-100">
+<label>Islamiat</label><input type="number" id="s6" placeholder="0-100">
+<br>
+<button onclick="calc()">Show My Result</button>
+<button id="resetBtn" onclick="location.reload()">Reset</button>
+<div class="out">
+<b>Name:</b> Muhammad Saqib<br>
+<b>Total:</b> <span id="oT">0 / 600</span><br>
+<b>Percentage:</b> <span id="oP">0%</span><br>
+<b>Grade:</b> <span id="oG">-</span><br>
+<b>Remarks:</b> <span id="oR">-</span>
+</div>
+</div>
+
+<div class="box">
+<h3 style="color:#0f766e">Saqib Assistant</h3>
+<div id="chat" class="chat">
+<div class="b left">Salam Saqib! Mujh se pucho "mera grade kya hai?" ya "mein pass hoon?"</div>
+</div>
+<div class="row">
+<input type="text" id="msg" placeholder="Message likho...">
+<button onclick="send()">Send</button>
+</div>
+</div>
+
+     <script src="app.js"></script>
+</body>
+</html>
